@@ -1,0 +1,408 @@
+<!doctype html>
+<html class="no-js " lang="zxx" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Birla International School - Contact Us</title>
+    <meta name="author" content="Birla International School">
+    <meta name="description" content="Birla International School HTML Template">
+    <meta name="keywords" content="Birla International School HTML Template">
+    <meta name="robots" content="INDEX,FOLLOW">
+
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Favicons - Place favicon.ico in the root directory -->
+    <link rel="apple-touch-icon" sizes="57x57" href="assets/img/favicons/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="assets/img/favicons/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="assets/img/favicons/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="assets/img/favicons/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="assets/img/favicons/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="assets/img/favicons/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="assets/img/favicons/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="assets/img/favicons/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicons/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicons/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="assets/img/favicons/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="assets/img/favicons/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--==============================
+	  Google Fonts
+	============================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--==============================
+	    All CSS File
+	============================== -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- Fontawesome Icon -->
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <!-- Magnific Popup -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
+    <!-- Swiper Js -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <!-- Theme Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- HELP DESK DROPDOWN -->
+<li class="menu-item-has-children">
+    <a href="#">Help Desk ▼</a>
+    <ul class="sub-menu">
+        <li><a href="#" id="openAdmissionModal">Admission Helpline</a></li>
+        <li><a href="#">Transport Help</a></li>
+        <li><a href="#">Hostel Help</a></li>
+        <li><a href="#">General Inquiry</a></li>
+    </ul>
+</li>
+
+
+<style>
+        /* Ensure html/body fill viewport so backdrop covers everything */
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        /* Stronger backdrop and ensure it stretches full viewport */
+        .modal-backdrop.show {
+            opacity: 0.60 !important;
+            /* make it darker */
+            background-color: rgba(0, 0, 0, 0.60) !important;
+            position: fixed;
+            inset: 0;
+            /* top:0; right:0; bottom:0; left:0; */
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* Ensure modal sits above backdrop */
+        .modal {
+            z-index: 1050;
+            /* default is 1050, keep it or increase if needed */
+        }
+
+        .modal-dialog {
+            z-index: 1060;
+            margin: 1.75rem auto;
+            max-width: 900px;
+            /* limit width so page is visible on sides */
+        }
+
+        /* Optional: slightly dim content inside modal header & soften corners */
+        .modal-content {
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+        }
+
+        .modal-header {
+            background: #f4e0df;
+            /* header color from screenshot */
+            border-bottom: none;
+        }
+
+        /* Table row alternates */
+        .inst-table tbody tr:nth-child(odd) {
+            background: #fffbe6;
+        }
+
+        /* soft yellow */
+        .inst-table tbody tr:nth-child(even) {
+            background: #eaf7ea;
+        }
+
+        /* soft green */
+        .inst-table tbody tr.highlight-blue {
+            background: #e6f3ff !important;
+        }
+
+        /* bullet styling */
+        .bullet {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #222;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        /* small fix for scrollable pages: keep backdrop fixed on top */
+        .modal-backdrop {
+            position: fixed;
+        }
+
+        /* Example page header using your uploaded image path */
+        .page-header {
+            height: 200px;
+            background-image: url("/mnt/data/8a4209d3-4ef4-439f-ad3d-f776f28523cf.png");
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.85);
+        }
+
+        /* Make sure modal doesn't push a white background across the page */
+        .container,
+        .page-container {
+            background: transparent;
+        }
+
+        /* Optional: style for the Close button */
+        .btn-close-custom {
+            background: #2f3f57;
+            color: #fff;
+            border-radius: 8px;
+            padding: 10px 18px;
+            border: 0;
+        }
+
+        /* If your site applies something like .site-wrapper { background:white } you can override here */
+        .site-wrapper {
+            background: transparent !important;
+        }
+    </style>
+<!-- MODAL BOX -->
+<div id="admissionModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <h2>Admission Helpline</h2>
+        <p>Contact us for admission-related support.</p>
+
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> admissions@example.com</p>
+    </div>
+</div>
+
+<style>
+
+/* Dropdown Styling */
+.menu-item-has-children {
+    position: relative;
+}
+
+.menu-item-has-children .sub-menu {
+    display: none;
+    position: absolute;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 10px 0;
+    min-width: 200px;
+    z-index: 100;
+}
+
+.menu-item-has-children:hover .sub-menu {
+    display: block;
+}
+
+.sub-menu li {
+    list-style: none;
+}
+
+.sub-menu li a {
+    display: block;
+    padding: 8px 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.sub-menu li a:hover {
+    background: #f1f1f1;
+}
+
+/* Modal Styling */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.close {
+    float: right;
+    font-size: 22px;
+    cursor: pointer;
+}
+</style>
+// Open Modal
+document.getElementById("openAdmissionModal").addEventListener("click", function(e) {
+    e.preventDefault();
+    document.getElementById("admissionModal").style.display = "flex";
+});
+
+// Close Modal
+document.querySelector(".close").onclick = function() {
+    document.getElementById("admissionModal").style.display = "none";
+};
+
+// Close if background is clicked
+window.onclick = function(event) {
+    if (event.target == document.getElementById("admissionModal")) {
+        document.getElementById("admissionModal").style.display = "none";
+    }
+};
+</style>
+</head>
+
+
+
+
+<body>
+
+
+
+
+<div class="modal fade" id="institutionModal" tabindex="-1" aria-labelledby="institutionModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                            <div class="modal-content">
+
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="institutionModalLabel">Institutions</h5>
+                                   
+                                    <button type="button" class="btn" data-bs-dismiss="modal" aria-label="Close">
+                                        <i class="fa fa-times"></i>
+                                    </button>
+                                </div>
+
+                                <!-- <div class="modal-body" > -->
+
+                                    <div class="modal-body" style="background:#f2f2f2;">
+
+                                    <div class="table-responsive">
+                                        <table class="inst-table w-100">
+                                            <thead>
+                                                <tr>
+                                                    <!-- <th style="width:68%; ">Institutions</th> -->
+
+                                                    <th
+                                                        style="width:68%; background:#eaeaea; font-weight:700; padding:12px 15px;">
+                                                        Institutions
+                                                    </th>
+                                                    <th
+                                                        style="width:68%;  background:#eaeaea; font-weight:700; padding:12px 15px;">
+                                                        Mobile No.</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td><span class="bullet"></span>CBSE : Class IX to XII</td>
+                                                    <td>9610-75-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>CBSE : Class Nursery to VIII</td>
+                                                    <td>9610-30-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>RBSE : Class VI to XII (Residential)
+                                                    </td>
+                                                    <td>9610-63-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>RBSE : Class IV to XII
+                                                        (Day-Scholars)</td>
+                                                    <td>9610-69-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>IIT - JEE | NEET</td>
+                                                    <td>9610-60-2222</td>
+                                                </tr>
+                                                <tr class="highlight-blue">
+                                                    <td><span class="bullet"></span>Olympiad | Pre Foundation</td>
+                                                    <td>9610-16-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>M.Sc. | M.A. | B.Sc. | B.A. | B.Com.
+                                                    </td>
+                                                    <td>9610-65-2222</td>
+                                                </tr>
+                                                <tr class="highlight-blue">
+                                                    <td><span class="bullet"></span>NDA | TES | SSB</td>
+                                                    <td>9610-79-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>Air Force | Navy | Army | Police
+                                                    </td>
+                                                    <td>9610-73-2222</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>B.Ed. | B.Sc. + B.Ed | B.A. + B.Ed.
+                                                    </td>
+                                                    <td>9610-65-2222</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                                    
+                                    
+                           
+           
+  
+
+
+
+
+
+    
+               
+            
+
+      
+    </script>
+
+  <!-- Jquery -->
+    <script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
+    <!-- Swiper Js -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Magnific Popup -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- Counter Up -->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <!-- Range Slider -->
+    <script src="assets/js/jquery-ui.min.js"></script>
+    <!-- Isotope Filter -->
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <!-- Wow Js -->
+    <script src="assets/js/wow.min.js"></script>
+
+    <!-- Gsap Animation -->
+    <script src="assets/js/gsap.min.js"></script>
+    <!-- ScrollTrigger -->
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <!-- SplitText -->
+    <script src="assets/js/SplitText.min.js"></script>
+    <!-- Lenis Js -->
+    <script src="assets/js/lenis.min.js"></script>
+    <!-- Main Js File -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

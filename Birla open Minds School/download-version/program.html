@@ -1,0 +1,2832 @@
+<!doctype html>
+<html class="no-js " lang="zxx" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Birla open minds international school</title>
+    <meta name="author" content="Birla">
+    <meta name="description" content="Birla open minds intrnational school">
+    <meta name="keywords" content="Birla open minds intrnational school">
+    <meta name="robots" content="INDEX,FOLLOW">
+
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Favicons - Place favicon.ico in the root directory -->
+    <link rel="apple-touch-icon" sizes="57x57" href="assets/img/favicons/appleicon57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="assets/img/favicons/appleicon60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="assets/img/favicons/appleicon72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="assets/img/favicons/appleicon76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="assets/img/favicons/appleicon114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="assets/img/favicons/appleicn120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="assets/img/favicons/appleicon144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="assets/img/favicons/appleicon152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/appleicon180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicons/androidicon192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicons/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="assets/img/favicons/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="assets/img/favicons/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--==============================
+	  Google Fonts
+	============================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--==============================
+	    All CSS File
+	============================== -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- Fontawesome Icon -->
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <!-- Magnific Popup -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
+    <!-- Swiper Js -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <!-- Theme Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+
+
+
+
+
+
+    <style>
+        /* Ensure html/body fill viewport so backdrop covers everything */
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        /* Stronger backdrop and ensure it stretches full viewport */
+        .modal-backdrop.show {
+            opacity: 0.60 !important;
+            /* make it darker */
+            background-color: rgba(0, 0, 0, 0.60) !important;
+            position: fixed;
+            inset: 0;
+            /* top:0; right:0; bottom:0; left:0; */
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* Ensure modal sits above backdrop */
+        .modal {
+            z-index: 1050;
+            /* default is 1050, keep it or increase if needed */
+        }
+
+        .modal-dialog {
+            z-index: 1060;
+            margin: 1.75rem auto;
+            max-width: 900px;
+            /* limit width so page is visible on sides */
+        }
+
+        /* Optional: slightly dim content inside modal header & soften corners */
+        .modal-content {
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+        }
+
+        .modal-header {
+            background: #f4e0df;
+            /* header color from screenshot */
+            border-bottom: none;
+        }
+
+        /* Table row alternates */
+        .inst-table tbody tr:nth-child(odd) {
+            background: #fffbe6;
+        }
+
+        /* soft yellow */
+        .inst-table tbody tr:nth-child(even) {
+            background: #eaf7ea;
+        }
+
+        /* soft green */
+        .inst-table tbody tr.highlight-blue {
+            background: #e6f3ff !important;
+        }
+
+        /* bullet styling */
+        .bullet {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #222;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        /* small fix for scrollable pages: keep backdrop fixed on top */
+        .modal-backdrop {
+            position: fixed;
+        }
+
+        /* Example page header using your uploaded image path */
+        .page-header {
+            height: 200px;
+            background-image: url("/mnt/data/8a4209d3-4ef4-439f-ad3d-f776f28523cf.png");
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.85);
+        }
+
+        /* Make sure modal doesn't push a white background across the page */
+        .container,
+        .page-container {
+            background: transparent;
+        }
+
+        /* Optional: style for the Close button */
+        .btn-close-custom {
+            background: #2f3f57;
+            color: #fff;
+            border-radius: 8px;
+            padding: 10px 18px;
+            border: 0;
+        }
+
+        /* If your site applies something like .site-wrapper { background:white } you can override here */
+        .site-wrapper {
+            background: transparent !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--[if lte IE 9]>
+    	<p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+  	<![endif]-->
+
+
+    <!--********************************
+   		Code Start From Here 
+	******************************** -->
+
+    <!--==============================
+     Preloader
+  ==============================-->
+    <div class="preloader ">
+        <button class="th-btn preloaderCls">Cancel Preloader </button>
+        <div class="preloader-inner">
+            <img src="images/Birllogo.png" alt="">
+            <span class="loader">
+                Birla Open Minds School
+                <span class="loading-text">Birla Open Minds School</span>
+            </span>
+        </div>
+    </div><!--==============================
+    Sidemenu
+============================== -->
+    <div class="sidemenu-wrapper ">
+        <div class="sidemenu-content">
+            <button class="closeButton sideMenuCls"><i class="far fa-times"></i></button>
+            <div class="widget footer-widget">
+                <div class="th-widget-about">
+                    <div class="about-logo">
+                        <a href="home-university.html">
+                            <img src="assets/img/footerimage.png" style="max-width:20%;" alt="Birla">
+                        </a>
+                    </div>
+                    <p class="about-text"><b>Birla Open Minds International School</b> began with a
+                        mission
+                        to create a space where
+                        curiosity grows and potential thrives. Today, that vision continues to
+                        inspire
+                        students,
+                        families, and the entire school community. </p>
+                    <div class="footer-info">
+                        <a href="#">
+                            <span class="footer-info-icon"><i class="fa-solid fa-location-dot"></i></span>Near Toll
+                            Plaza,Bibinagar,
+                            Yadadri District – Telangana,
+                            Pin Code - 508126.
+                        </a>
+                        <a href="mailto: info@birlaopenmindsschool.in">
+                            <span class="footer-info-icon"><i class="fa-solid fa-envelope"></i></span>
+                            info@birlaopenmindsschool.in
+                        </a>
+                        <a href="contact numbers">
+                            <span class="footer-info-icon"><i class="fa-solid fa-phone"></i></span>
+                            +91 7386597952 , 9154327991.
+
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!--<div class="widget footer-widget">
+                <h3 class="widget_title">Recent Posts</h3>
+                <div class="recent-post-wrap">
+                    <div class="recent-post">
+                        <div class="media-img">
+                            <a href="blog-details.html"><img src="assets/img/blog/recent-post-1-1.jpg" alt="Blog Image"></a>
+                        </div>
+                        <div class="media-body">
+                            <h4 class="post-title">
+                                <a class="text-inherit" href="blog-details.html">Trailblazers in Faculty Perspectives</a>
+                            </h4>
+                            <div class="recent-post-meta">
+                                <a href="blog.html"><i class="far fa-calendar"></i>26/6/2025</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="recent-post">
+                        <div class="media-img">
+                            <a href="blog-details.html"><img src="assets/img/blog/recent-post-1-2.jpg" alt="Blog Image"></a>
+                        </div>
+                        <div class="media-body">
+                            <h4 class="post-title"><a class="text-inherit" href="blog-details.html">Future Focus Preparing for Tomorrow</a></h4>
+                            <div class="recent-post-meta">
+                                <a href="blog.html"><i class="far fa-calendar"></i>24/6/2025</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="recent-post">
+                        <div class="media-img">
+                            <a href="blog-details.html"><img src="assets/img/blog/recent-post-1-3.jpg" alt="Blog Image"></a>
+                        </div>
+                        <div class="media-body">
+                            <h4 class="post-title">
+                                <a class="text-inherit" href="blog-details.html">The Green Initiative Sustainability in Action</a>
+                            </h4>
+                            <div class="recent-post-meta">
+                                <a href="blog.html"><i class="far fa-calendar"></i>24/6/2025</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="widget footer-widget">
+                <h3 class="widget_title">Popular Tags</h3>
+                <div class="th-social">
+                    <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+                    <a href="https://pinterest.com"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://linkedin.com"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>-->
+        </div>
+    </div>
+    <div class="popup-search-box">
+        <button class="searchClose"><i class="far fa-times"></i></button>
+        <form action="#">
+            <input type="text" placeholder="What are you looking for?">
+            <button type="submit"><i class="fal fa-search"></i></button>
+        </form>
+    </div><!--==============================
+    Mobile Menu
+  ============================== -->
+    <div class="th-menu-wrapper">
+        <div class="th-menu-area text-center">
+            <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
+            <div class="mobile-logo">
+                <a href="home-university.html"><img src="assets/img/logo.svg" alt="Stadum"></a>
+            </div>
+            <div class="th-mobile-menu">
+                <ul>
+                    <li class="menu-item-has-children">
+                        <a href="home-university.html">Home</a>
+                        <ul class="sub-menu">
+                            <li><a href="index.html">University Home</a></li>
+                            <li><a href="home-admission.html">Admission Home</a></li>
+                            <li><a href="home-courses.html">Course Home</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="menu-item-has-children">
+                        <a href="#">Programs</a>
+                        <ul class="sub-menu">
+                            <li><a href="program.html">Programs Style 1</a></li>
+                            <li><a href="program-2.html">Programs Style 2</a></li>
+                            <li><a href="program-details.html">Program Details</a></li>
+                            <li><a href="program-details-sidebar.html">Program Details With Sidebar</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#">Pages</a>
+                        <ul class="sub-menu">
+                            <li class="menu-item-has-children">
+                                <a href="#">Shop</a>
+                                <ul class="sub-menu">
+                                    <li><a href="shop.html">Shop</a></li>
+                                    <li><a href="shop-details.html">Shop Details</a></li>
+                                    <li><a href="cart.html">Cart Page</a></li>
+                                    <li><a href="checkout.html">Checkout</a></li>
+                                    <li><a href="wishlist.html">Wishlist</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="menu-item-has-children">
+                                <a href="#">Faculties</a>
+                                <ul class="sub-menu">
+                                    <li><a href="faculty.html">Faculty</a></li>
+                                    <li><a href="faculty-details.html">Faculty Details</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="alumni.html">Alumni Page</a></li>
+                            <li class="menu-item-has-children">
+                                <a href="#">Researches</a>
+                                <ul class="sub-menu">
+                                    <li><a href="research.html">Research</a></li>
+                                    <li><a href="research-details.html">Research Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="menu-item-has-children">
+                                <a href="#">Teachers</a>
+                                <ul class="sub-menu">
+                                    <li><a href="teacher.html">Teacher</a></li>
+                                    <li><a href="teacher-details.html">Teacher Details</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="campus.html">Campus Life</a></li>
+                            <li><a href="pricing.html">Pricing Plan</a></li>
+                            <li><a href="faq.html">Faqs Page</a></li>
+                            <li><a href="error.html">Error Page</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#">Events</a>
+                        <ul class="sub-menu">
+                            <li><a href="event.html">Events Page</a></li>
+                            <li><a href="event-details.html">Event Details</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#">Blogs</a>
+                        <ul class="sub-menu">
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="blog-details.html">Blog Details</a></li>
+                            <li><a href="blog-details-sidebar.html">Blog Details With Sidebar</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div><!--==============================
+    Header Area
+==============================-->
+    <header class="th-header header-layout2">
+        <div class="header-top">
+            <div class="container th-container4">
+                <div class="row justify-content-center justify-content-lg-between align-items-center gy-2">
+                    <div class="col-auto d-none d-lg-block">
+                        <div class="header-links">
+                            <ul class="header-left-wrap">
+                                <li>
+
+                                </li>
+                                <div class="widget footer-widget">
+                                    <div class="th-social">
+                                        <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+                                        <a href="https://pinterest.com"><i class="fab fa-pinterest-p"></i></a>
+                                        <a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+                                        <a href="https://linkedin.com"><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="header-links">
+                            <ul class="header-right-wrap">
+                                <li>
+                                    <i class="fa-solid fa-user"></i>
+                                    <a href="https://birlabibinagar.appedu.in/index.php/login/login_form"
+                                        target="_blank">
+                                        Login
+                                    </a>
+                                </li>
+                                <li>
+                                    <i class="fas fa-comments"></i>
+                                    <a href="faq.html">FAQ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!--<div class="col-auto">
+                        <div class="header-links">
+                            <ul class="header-right-wrap">
+                                <li><i class="fa-solid fa-user"></i><a href="#login-form" class="popup-content">Login / Register</a></li>
+                                <li><i class="fas fa-comments"></i><a href="faq.html">FAQ</a></li>
+                                <li>
+                                    <div class="dropdown-link">
+                                        <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink2" data-bs-toggle="dropdown" aria-expanded="false"><img src="assets/img/icon/lang.svg" alt=""> </a>
+                                        <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink2">
+                                            <li>
+                                                <a href="#">German</a>
+                                                <a href="#">French</a>
+                                                <a href="#">Italian</a>
+                                                <a href="#">Latvian</a>
+                                                <a href="#">Spanish</a>
+                                                <a href="#">Greek</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>-->
+                </div>
+            </div>
+        </div>
+        <div class="sticky-wrapper">
+            <!-- Main Menu Area -->
+            <!-- Main Menu Area -->
+            <div class="menu-area">
+                <div class="container th-container4">
+                    <div class="row align-items-center justify-content-between">
+                        <div class="col-auto">
+                            <div class="header-logo">
+                                <a href="home-university.html">
+                                    <img src="assets/img/footerimage.png" style="max-width:50%;" alt="Birla">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-auto d-none d-xl-block">
+                            <nav class="main-menu">
+                                <ul>
+                                    <li><a href="home-university.html">Home</a></li>
+                                    <!-- <li class="menu-item-has-children">
+                                        <a href="home-university.html">Home</a>
+                                        <ul class="mega-menu mega-menu-content mega-scroll">
+                                            <li>
+                                                <div class="container">
+                                                    <div class="row gy-4">
+                                                        <div class="col-lg-4">
+                                                            <div class="mega-menu-box">
+                                                                <div class="mega-menu-img">
+                                                                    <img src="assets/img/pages/home-university.jpg" alt="Home One">
+                                                                    <div class="btn-wrap">
+                                                                        <a href="home-university.html" class="th-btn">Multipage</a>
+                                                                        <a href="home-university-op.html" class="th-btn">Onepage</a>
+                                                                    </div>
+                                                                </div>
+                                                                <h3 class="mega-menu-title"><a href="home-university.html">Home University</a></h3>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-lg-4">
+                                                            <div class="mega-menu-box">
+                                                                <div class="mega-menu-img">
+                                                                    <img src="assets/img/pages/home-admission.jpg" alt="Home Two">
+                                                                    <div class="btn-wrap">
+                                                                        <a href="home-admission.html" class="th-btn">Multipage</a>
+                                                                        <a href="home-admission-op.html" class="th-btn">Onepage</a>
+                                                                    </div>
+                                                                </div>
+                                                                <h3 class="mega-menu-title"><a href="home-admission.html">Home Admission</a></h3>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-lg-4">
+                                                            <div class="mega-menu-box">
+                                                                <div class="mega-menu-img">
+                                                                    <img src="assets/img/pages/home-courses.jpg" alt="Home Three">
+                                                                    <div class="btn-wrap">
+                                                                        <a href="home-courses.html" class="th-btn">Multipage</a>
+                                                                        <a href="home-courses-op.html" class="th-btn">Onepage</a>
+                                                                    </div>
+                                                                </div>
+                                                                <h3 class="mega-menu-title"><a href="home-courses.html">Home Courses</a>
+                                                                </h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                -->
+                                    <li><a href="about.html">About Us</a></li>
+                                    <li><a href="program.html">Programs</a></li>
+                                    <!-- <li class="menu-item-has-children">
+                                        <a href="#">Programs</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="program.html">Programs Style 1</a></li>
+                                            <li><a href="program-2.html">Programs Style 2</a></li>
+                                            <li><a href="program-details.html">Program Details</a></li>
+                                            <li><a href="program-details-sidebar.html">Program Details With Sidebar</a></li>
+                                        </ul>
+                                    </li>-->
+                                    <li class="menu-item-has-children">
+                                        <a href="#">Pages</a>
+                                        <ul class="sub-menu">
+                                            <!--<li class="menu-item-has-children">
+                                                <a href="#">Shop</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="shop.html">Shop</a></li>
+                                                    <li><a href="shop-details.html">Shop Details</a></li>
+                                                    <li><a href="cart.html">Cart Page</a></li>
+                                                    <li><a href="checkout.html">Checkout</a></li>
+                                                    <li><a href="wishlist.html">Wishlist</a></li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="menu-item-has-children">
+                                                <a href="#">Faculties</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="faculty.html">Faculty</a></li>
+                                                    <li><a href="faculty-details.html">Faculty Details</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="alumni.html">Alumni Page</a></li>
+                                            <li class="menu-item-has-children">
+                                                <a href="#">Researches</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="research.html">Research</a></li>
+                                                    <li><a href="research-details.html">Research Details</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href="#">Teachers</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="teacher.html">Teacher</a></li>
+                                                    <li><a href="teacher-details.html">Teacher Details</a></li>
+                                                </ul>
+                                            </li>-->
+                                            <li><a href="teacher.html">&nbsp;&nbsp;&nbsp;&nbsp;Teacher</a></li>
+                                            <li><a href="campus.html">Campus Life</a></li>
+                                            <li><a href="faq.html">&nbsp;FAQs</a></li>
+                                            <!--<li><a href="pricing.html">Pricing Plan</a></li>
+                                            <li><a href="faq.html">Faqs Page</a></li>
+                                            <li><a href="error.html">Error Page</a></li>-->
+                                        </ul>
+                                    </li>
+                                    <li><a href="event.html">Events</a></li>
+                                    <!--<li class="menu-item-has-children">
+                                        <a href="#">Events</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="event.html">Events Page</a></li>
+                                            <li><a href="event-details.html">Event Details</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="menu-item-has-children">
+                                        <a href="#">Blogs</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="blog.html">Blog</a></li>
+                                            <li><a href="blog-details.html">Blog Details</a></li>
+                                            <li><a href="blog-details-sidebar.html">Blog Details With Sidebar</a></li>
+                                        </ul>
+                                    </li>-->
+
+                                    </li>
+                                    <li class="menu-item-has-children">
+                                        <a href="#">Help Desk</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="contact.html">&nbsp;&nbsp;&nbsp;&nbsp;Contact Us</a></li>
+
+
+                                            <li>
+                                                <a href="#" data-bs-toggle="modal" data-bs-target="#institutionModal">
+                                                    Admission Helpline
+                                                </a>
+                                            </li>
+                                            <li><a href="Contact-to-cashier.html">Contact to Cashier</a></li>
+                                            <li><a href="Contact-to-management.html">Contact to Management</a></li>
+
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="col-auto">
+                            <div class="header-right">
+                                <button class="header-search searchBoxToggler">
+                                    <i class="fa-regular fa-magnifying-glass"></i>
+                                </button>
+                                <a href="#" class="icon-btn sideMenuToggler d-none d-xl-block"><img
+                                        src="assets/img/icon/grid.svg" alt=""></a>
+                                <div class="header-action">
+                                    <a href="contact.html" class="th-btn th-icon"> Apply Now</a>
+                                </div>
+                                <button type="button" class="th-menu-toggle d-inline-block d-xl-none"><i
+                                        class="far fa-bars"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header> <!--==============================
+    Breadcumb
+============================== -->
+    <div class="breadcumb-wrapper position-relative " data-bg-src="assets/img/shape/breadcrumb-shep.png">
+        <div class="breadcumb-banner">
+            <img src="assets/img/breadcrumb/top-nav-image-min.jpg" alt="bg-banner">
+        </div>
+        <div class="breadcumb-shape">
+            <img src="assets/img/shape/triangle-light.png" alt="shape" class="jump">
+        </div>
+        <div class="container th-container4">
+            <div class="row">
+                <div class="col-xxl-5">
+                    <div class="breadcumb-content">
+                        <h1 class="breadcumb-title">All Programs</h1>
+                        <ul class="breadcumb-menu">
+                            <li><a href="home-university.html">Home</a></li>
+                            <li>All Programs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><!--==============================
+Program Area Home 2 
+==============================-->
+    <section class="program-area2 position-relative overflow-hidden space overflow-hidden" id="program-sec">
+        <div class="container th-container4">
+            <div class="row justify-content-between">
+                <div class="col-xl-6 col-xxl-6">
+                    <div class="title-area pe-xl-4">
+                        <h2 class="sec-title text-anim2">We offer three specialized learning divisions <span
+                                class="d-block"></span></h2>
+                        <p class="mt-20 wow fadeInUp" data-wow-delay=".3s">A strong future begins with strong schooling,
+                            and our institution supports every child at each stage of learning. From early foundational
+                            skills in Pre-Primary to core academics in Primary and advanced readiness in High School, we
+                            guide students step-by-step toward confidence, knowledge, and success.</p>
+                        <span><a href="faq.html"> Have more questions? </a> Check our help center or contact our <a
+                                href="contact.html"> support team </a></span>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-xxl-3">
+                    <div class="title-area">
+                        <h2 class="sec-title">Our Programs</h2>
+                        <div class="program-btn mt-25">
+                            <a href="about.html" class="th-btn style-border2">Pre-Primary Classes</a>
+                            <a href="about.html" class="th-btn style-border2">Primary Classes</a>
+                            <a href="about.html" class="th-btn style-border2">High School</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row gy-4">
+                <div class="col-md-2">
+                    <div class="program-image global-img">
+                        <img src="assets/img/program/program1.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="program-image global-img">
+                        <img src="assets/img/program/program2.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="program-image global-img">
+                        <img src="assets/img/program/program3.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="program-image global-img">
+                        <img src="assets/img/program/program4.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="program-image global-img">
+                        <img src="assets/img/program/program5.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="shape-mockup movingX d-none d-xl-inline-block" data-bottom="0%" data-right="0%">
+            <img src="assets/img/shape/shape-9.png" alt="Stadum">
+        </div>
+    </section>
+    <section class="faq-area-3 position-relative overflow-hidden space-bottom overflow-hidden" id="faq-sec">
+        <div class="container th-container4">
+            <div class="row space-extra-bottom">
+                <h2 class="sec-title">Pre-primary Section</h2>
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion1">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".1s">
+                            <div class="accordion-header" id="collapse-item-1">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-1" aria-expanded="true" aria-controls="collapse-1">
+                                    Nursery</button>
+                            </div>
+                            <div id="collapse-1" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-1" data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic1.jpg">
+                                    <ul class="list">
+                                        <li>English Basics</li>
+                                        <li>Phonics</li>
+                                        <li>Numbers / Early Math</li>
+                                        <li>Rhymes & Stories</li>
+                                        <li>Environmental Awareness</li>
+                                        <li>Art & Craft</li>
+                                        <li>Physical Activities / Games</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-2" aria-expanded="false" aria-controls="collapse-2">
+                                    Mechanical Engineering </button>
+                            </div>
+                            <div id="collapse-2" class="accordion-collapse collapse " aria-labelledby="collapse-item-2"
+                                data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-2.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-3" aria-expanded="false" aria-controls="collapse-3">
+                                    History & Politics </button>
+                            </div>
+                            <div id="collapse-3" class="accordion-collapse collapse " aria-labelledby="collapse-item-3"
+                                data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-3.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div> -->
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-4" aria-expanded="false" aria-controls="collapse-4">
+                                    Marketing </button>
+                            </div>
+                            <div id="collapse-4" class="accordion-collapse collapse " aria-labelledby="collapse-item-4"
+                                data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-4.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                        <!--<div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-5" aria-expanded="false" aria-controls="collapse-5">
+                                    English </button>
+                            </div>
+                            <div id="collapse-5" class="accordion-collapse collapse " aria-labelledby="collapse-item-5"
+                                data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-6">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-6" aria-expanded="false" aria-controls="collapse-6">
+                                    Computer Science </button>
+                            </div>
+                            <div id="collapse-6" class="accordion-collapse collapse " aria-labelledby="collapse-item-6"
+                                data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-7" aria-expanded="false" aria-controls="collapse-7">
+                                    Criminal Justice </button>
+                            </div>
+                            <div id="collapse-7" class="accordion-collapse collapse " aria-labelledby="collapse-item-7"
+                                data-bs-parent="#faqAccordion1">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion2">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-8">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-8" aria-expanded="true" aria-controls="collapse-8">
+                                    LkG </button>
+                            </div>
+                            <div id="collapse-8" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-8" data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic1.jpg">
+                                    <ul class="list">
+                                        <li>English Basics</li>
+                                        <li>Phonics</li>
+                                        <li>Numbers / Early Math</li>
+                                        <li>Rhymes & Stories</li>
+                                        <li>Environmental Awareness</li>
+                                        <li>Art & Craft</li>
+                                        <li>Physical Activities / Games</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-9">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-9" aria-expanded="false" aria-controls="collapse-9">
+                                    Art Education </button>
+                            </div>
+                            <div id="collapse-9" class="accordion-collapse collapse " aria-labelledby="collapse-item-9"
+                                data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-10">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-10" aria-expanded="false" aria-controls="collapse-10">
+                                    Biology </button>
+                            </div>
+                            <div id="collapse-10" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-10" data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-11">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-11" aria-expanded="false" aria-controls="collapse-11">
+                                    Chemistry </button>
+                            </div>
+                            <div id="collapse-11" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-11" data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-12">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-12" aria-expanded="false" aria-controls="collapse-12">
+                                    Business Admistration </button>
+                            </div>
+                            <div id="collapse-12" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-12" data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-8.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-13">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-13" aria-expanded="false" aria-controls="collapse-13">
+                                    Art Education </button>
+                            </div>
+                            <div id="collapse-13" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-13" data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-9.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".8s">
+                            <div class="accordion-header" id="collapse-item-14">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-14" aria-expanded="false" aria-controls="collapse-14">
+                                    Elementry Education </button>
+                            </div>
+                            <div id="collapse-14" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-14" data-bs-parent="#faqAccordion2">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-10.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion3">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-15">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-15" aria-expanded="true" aria-controls="collapse-15">
+                                    UKG </button>
+                            </div>
+                            <div id="collapse-15" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-15" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic1.jpg">
+                                    <ul class="list">
+                                        <li>English Basics</li>
+                                        <li>Phonics</li>
+                                        <li>Numbers / Early Math</li>
+                                        <li>Rhymes & Stories</li>
+                                        <li>Environmental Awareness</li>
+                                        <li>Art & Craft</li>
+                                        <li>Physical Activities / Games</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!--<div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-16">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-16" aria-expanded="false" aria-controls="collapse-16">
+                                    Criminal Justice </button>
+                            </div>
+                            <div id="collapse-16" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-16" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-4.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-17">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-17" aria-expanded="false" aria-controls="collapse-17">
+                                    English Language Arts </button>
+                            </div>
+                            <div id="collapse-17" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-17" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-18">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-18" aria-expanded="false" aria-controls="collapse-18">
+                                    Computer Systems </button>
+                            </div>
+                            <div id="collapse-18" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-18" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-19">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-19" aria-expanded="false" aria-controls="collapse-19">
+                                    Biology Education </button>
+                            </div>
+                            <div id="collapse-19" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-19" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-20">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-20" aria-expanded="false" aria-controls="collapse-20">
+                                    Conservation Science </button>
+                            </div>
+                            <div id="collapse-20" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-20" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-8.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".8s">
+                            <div class="accordion-header" id="collapse-item-21">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-21" aria-expanded="false" aria-controls="collapse-21">
+                                    Health & Physical Education </button>
+                            </div>
+                            <div id="collapse-21" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-21" data-bs-parent="#faqAccordion3">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-9.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+            </div>
+
+            <div class="row space-extra-bottom">
+                <h2 class="sec-title">Primary Sections</h2>
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion4">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".1s">
+                            <div class="accordion-header" id="collapse-item-22">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-22" aria-expanded="true" aria-controls="collapse-22">
+                                    Class-1 </button>
+                            </div>
+                            <div id="collapse-22" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-22" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic2.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Environmental Science (EVS)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>General Knowledge</li>
+                                        <li>Art & Craft</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-23">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-23" aria-expanded="false" aria-controls="collapse-23">
+                                    Class-4 </button>
+                            </div>
+                            <div id="collapse-23" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-23" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic2.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Environmental Science (EVS)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>General Knowledge</li>
+                                        <li>Art & Craft</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!--<div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-24">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-24" aria-expanded="false" aria-controls="collapse-24">
+                                    English Language Arts </button>
+                            </div>
+                          <div id="collapse-24" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-24" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-3.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-25">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-25" aria-expanded="false" aria-controls="collapse-25">
+                                    Computer Science </button>
+                            </div>
+                            <div id="collapse-25" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-25" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-4.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-26">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-26" aria-expanded="false" aria-controls="collapse-26">
+                                    Computer Systems </button>
+                            </div>
+                            <div id="collapse-26" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-26" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-27">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-27" aria-expanded="false" aria-controls="collapse-27">
+                                    Biology Education </button>
+                            </div>
+                            <div id="collapse-27" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-27" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-28">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-28" aria-expanded="false" aria-controls="collapse-28">
+                                    Conservation Scienc </button>
+                            </div>
+                            <div id="collapse-28" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-28" data-bs-parent="#faqAccordion4">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion5">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-29">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-29" aria-expanded="true" aria-controls="collapse-29">
+                                    Class-2 </button>
+                            </div>
+                            <div id="collapse-29" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-29" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic2.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Environmental Science (EVS)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>General Knowledge</li>
+                                        <li>Art & Craft</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-30">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-30" aria-expanded="false" aria-controls="collapse-30">
+                                    Class-5 </button>
+                            </div>
+                            <div id="collapse-30" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-30" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic2.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Environmental Science (EVS)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>General Knowledge</li>
+                                        <li>Art & Craft</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!--  <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-31">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-31" aria-expanded="false" aria-controls="collapse-31">
+                                    History & Politics </button>
+                            </div>
+                            <div id="collapse-31" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-31" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-32">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-32" aria-expanded="false" aria-controls="collapse-32">
+                                    Marketing </button>
+                            </div>
+                            <div id="collapse-32" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-32" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-33">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-33" aria-expanded="false" aria-controls="collapse-33">
+                                    Accounting </button>
+                            </div>
+                            <div id="collapse-33" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-33" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-8.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-34">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-34" aria-expanded="false" aria-controls="collapse-34">
+                                    Art Education </button>
+                            </div>
+                            <div id="collapse-34" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-34" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-9.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".8s">
+                            <div class="accordion-header" id="collapse-item-35">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-35" aria-expanded="false" aria-controls="collapse-35">
+                                    Biology </button>
+                            </div>
+                            <div id="collapse-35" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-35" data-bs-parent="#faqAccordion5">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-10.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion6">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-36">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-36" aria-expanded="true" aria-controls="collapse-36">
+                                    Class-3 </button>
+                            </div>
+                            <div id="collapse-36" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-36" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic2.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Environmental Science (EVS)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>General Knowledge</li>
+                                        <li>Art & Craft</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-37">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-37" aria-expanded="false" aria-controls="collapse-37">
+                                    Criminal Justice </button>
+                            </div>
+                            <div id="collapse-37" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-37" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-4.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-38">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-38" aria-expanded="false" aria-controls="collapse-38">
+                                    Biochemistry </button>
+                            </div>
+                            <div id="collapse-38" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-38" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-39">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-39" aria-expanded="false" aria-controls="collapse-39">
+                                    Art Education </button>
+                            </div>
+                            <div id="collapse-39" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-39" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-40">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-40" aria-expanded="false" aria-controls="collapse-40">
+                                    English </button>
+                            </div>
+                            <div id="collapse-40" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-40" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-41">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-41" aria-expanded="false" aria-controls="collapse-41">
+                                    Elementry Education </button>
+                            </div>
+                            <div id="collapse-41" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-41" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-8.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".8s">
+                            <div class="accordion-header" id="collapse-item-42">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-42" aria-expanded="false" aria-controls="collapse-42">
+                                    Business Admistration </button>
+                            </div>
+                            <div id="collapse-42" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-42" data-bs-parent="#faqAccordion6">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-9.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <h2 class="sec-title">High school Classes</h2>
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion7">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".1s">
+                            <div class="accordion-header" id="collapse-item-43">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-43" aria-expanded="true" aria-controls="collapse-43">
+                                    Class-6 </button>
+                            </div>
+                            <div id="collapse-43" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-43" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic3.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Science (Physics, Chemistry, Biology)</li>
+                                        <li>Social Studies (History, Civics, Geography)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>Physical Education</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-44">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-44" aria-expanded="false" aria-controls="collapse-44">
+                                    Class-9 </button>
+                            </div>
+                            <div id="collapse-44" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-44" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic3.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Science (Physics, Chemistry, Biology)</li>
+                                        <li>Social Studies (History, Civics, Geography)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>Physical Education</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-45">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-45" aria-expanded="false" aria-controls="collapse-45">
+                                    Biochemistry </button>
+                            </div>
+                            <div id="collapse-45" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-45" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-3.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-46">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-46" aria-expanded="false" aria-controls="collapse-46">
+                                    Marketing </button>
+                            </div>
+                            <div id="collapse-46" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-46" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-4.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-47">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-47" aria-expanded="false" aria-controls="collapse-47">
+                                    Master of Health Care </button>
+                            </div>
+                            <div id="collapse-47" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-47" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-48">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-48" aria-expanded="false" aria-controls="collapse-48">
+                                    Master of Information System </button>
+                            </div>
+                            <div id="collapse-48" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-48" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-49">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-49" aria-expanded="false" aria-controls="collapse-49">
+                                    English Language Arts </button>
+                            </div>
+                            <div id="collapse-49" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-49" data-bs-parent="#faqAccordion7">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion8">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-50">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-50" aria-expanded="true" aria-controls="collapse-50">
+                                    Class-7 </button>
+                            </div>
+                            <div id="collapse-50" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-50" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic3.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Science (Physics, Chemistry, Biology)</li>
+                                        <li>Social Studies (History, Civics, Geography)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>Physical Education</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-51">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-51" aria-expanded="false" aria-controls="collapse-51">
+                                    Class-10 </button>
+                            </div>
+                            <div id="collapse-51" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-51" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic3.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Science (Physics, Chemistry, Biology)</li>
+                                        <li>Social Studies (History, Civics, Geography)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>Physical Education</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!--<div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-52">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-52" aria-expanded="false" aria-controls="collapse-52">
+                                    Biology Education </button>
+                            </div>
+                            <div id="collapse-52" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-52" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-53">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-53" aria-expanded="false" aria-controls="collapse-53">
+                                    Conservation Science </button>
+                            </div>
+                            <div id="collapse-53" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-53" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-54">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-54" aria-expanded="false" aria-controls="collapse-54">
+                                    Health & Physical Education </button>
+                            </div>
+                            <div id="collapse-54" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-54" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-8.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-55">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-55" aria-expanded="false" aria-controls="collapse-55">
+                                    Master of Leadership </button>
+                            </div>
+                            <div id="collapse-55" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-55" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-9.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".8s">
+                            <div class="accordion-header" id="collapse-item-56">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-56" aria-expanded="false" aria-controls="collapse-56">
+                                    Master of Business </button>
+                            </div>
+                            <div id="collapse-56" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-56" data-bs-parent="#faqAccordion8">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-10.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="accordion" id="faqAccordion9">
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="accordion-header" id="collapse-item-57">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-57" aria-expanded="true" aria-controls="collapse-57">
+                                    Class-8 </button>
+                            </div>
+                            <div id="collapse-57" class="accordion-collapse collapse show"
+                                aria-labelledby="collapse-item-57" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/academic/academic3.jpg">
+                                    <ul class="list">
+                                        <li>English</li>
+                                        <li>Mathematics</li>
+                                        <li>Science (Physics, Chemistry, Biology)</li>
+                                        <li>Social Studies (History, Civics, Geography)</li>
+                                        <li>Telugu / Hindi (Second Language)</li>
+                                        <li>Computer Science</li>
+                                        <li>Physical Education</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!--<div class="accordion-card style3 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="accordion-header" id="collapse-item-58">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-58" aria-expanded="false" aria-controls="collapse-58">
+                                    Chemistry </button>
+                            </div>
+                            <div id="collapse-58" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-58" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-4.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="accordion-header" id="collapse-item-59">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-59" aria-expanded="false" aria-controls="collapse-59">
+                                    Business Admistration </button>
+                            </div>
+                            <div id="collapse-59" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-59" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-5.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="accordion-header" id="collapse-item-60">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-60" aria-expanded="false" aria-controls="collapse-60">
+                                    Art Education </button>
+                            </div>
+                            <div id="collapse-60" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-60" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-6.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".6s">
+                            <div class="accordion-header" id="collapse-item-61">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-61" aria-expanded="false" aria-controls="collapse-61">
+                                    English </button>
+                            </div>
+                            <div id="collapse-61" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-61" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-7.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="accordion-header" id="collapse-item-62">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-62" aria-expanded="false" aria-controls="collapse-62">
+                                    Elementry Education </button>
+                            </div>
+                            <div id="collapse-62" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-62" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-8.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-card style3 wow fadeInUp" data-wow-delay=".8s">
+                            <div class="accordion-header" id="collapse-item-63">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-63" aria-expanded="false" aria-controls="collapse-63">
+                                    Business Admistration </button>
+                            </div>
+                            <div id="collapse-63" class="accordion-collapse collapse "
+                                aria-labelledby="collapse-item-63" data-bs-parent="#faqAccordion9">
+                                <div class="accordion-body" data-bg-src="assets/img/faq/faq-2-9.jpg">
+                                    <ul class="list">
+                                        <li>Criminalist</li>
+                                        <li>Immunologist</li>
+                                        <li>Medical Technologist</li>
+                                        <li>Analytic Biochemist</li>
+                                        <li>Microbiologist</li>
+                                        <li>Quality Control Technician</li>
+                                        <li>Clinical Laboratory Technologist</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><!--==============================
+Process Area  
+==============================-->
+    <section class="process-area space overflow-hidden position-relative space-bottom overflow-hidden">
+        <div class="container th-container4">
+            <div class="title-area text-center">
+                <span class="sub-title">ADDMISSION PROCESS</span>
+                <h2 class="sec-title">Apply Birla Open Minds international School in 3 easy steps</h2>
+
+            </div>
+            <div class="process-card_wrapp">
+                <div class="process-card">
+                    <div class="process-card_icon">
+                        <span class="number">01 <span class="step">Step</span></span>
+                    </div>
+                    <div class="process-card_content">
+                        <h2 class="box-title">Enquiry & Campus Visit</h2>
+                        <p class="process-card_text">Parents submit an enquiry form and visit the school to understand
+                            the curriculum, facilities, and admission process.</p>
+                        <a class="th-btn style-border1 th-icon" href="contact.html">Contact us Now</a>
+                    </div>
+                    <div class="process-card_img">
+                        <img src="assets/img/icon/process_1_1.svg" alt="Process">
+                    </div>
+                </div>
+                <div class="process-card">
+                    <div class="process-card_icon">
+                        <span class="number">02 <span class="step">Step</span></span>
+                    </div>
+                    <div class="process-card_content">
+                        <h2 class="box-title">Application & Document Submission</h2>
+                        <p class="process-card_text">Fill out the admission form, submit required documents, and
+                            schedule an interaction/assessment based on the grade level.</p>
+                        <a class="th-btn style-border1 th-icon" href="contact.html">Contact Us Now </a>
+                    </div>
+                    <div class="process-card_img">
+                        <img src="assets/img/icon/process_1_2.svg" alt="Process">
+                    </div>
+                </div>
+                <div class="process-card">
+                    <div class="process-card_icon">
+                        <span class="number">03 <span class="step">Step</span></span>
+                    </div>
+                    <div class="process-card_content">
+                        <h2 class="box-title">Confirmation & Enrollment</h2>
+                        <p class="process-card_text">Once the application is approved, pay the admission fee and
+                            complete enrollment to secure your child’s seat.</p>
+                        <a class="th-btn style-border1 th-icon" href="contact.html">Contact Us Now</a>
+                    </div>
+                    <div class="process-card_img">
+                        <img src="assets/img/icon/process_1_3.svg" alt="Process">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="shape-mockup movingX d-none d-xl-block" data-bottom="2%" data-right="3%">
+            <img src="assets/img/shape/shape-10.png" alt="shape">
+        </div>
+    </section> <!--==============================
+Team Area  
+==============================
+    <section class="team-area3 space" id="instr-sec">
+        <div class="instr-shape1 shape-mockup movingX d-none d-xl-block" data-right="14%" data-top="8%"><img src="assets/img/shape/cat-3-1.png" alt="Stadum"></div>
+        <div class="container th-container4">
+            <div class="row justify-content-between">
+                <div class="col-xxl-4 col-xl-9 col-lg-8 col-md-10">
+                    <div class="title-area">
+                        <span class="sub-title text-anim">PROFESSORS</span>
+                        <h2 class="sec-title text-anim2">University Professors</h2>
+                    </div>
+                </div>
+                <div class="col-auto align-self-end">
+                    <div class="sec-btn">
+                        <div class="icon-box d-none d-lg-flex">
+                            <button data-slider-prev="#teamSlider3" class="slider-arrow style3 default"><i class="far fa-arrow-left"></i></button>
+                            <button data-slider-next="#teamSlider3" class="slider-arrow style3 default"><i class="far fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-area">
+                <div class="swiper th-slider instr-slider1" id="teamSlider3" data-slider-options='{"breakpoints": {"0":{"slidesPerView": 1, "autoplay" : "true"},"768":{"slidesPerView": 2},
+                    "992":{"slidesPerView": 3},"1299":   {"slidesPerView": 3},"1300":{"slidesPerView": 4}},"slidesPerView" : "4","spaceBetween": "24","loop": "true","autoplay" : "false"}'>
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-1.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Kristin Watson</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-2.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Ralph Edwards</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-3.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Jerome Bell</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-4.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Leslie Alexander</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-5.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Priya Ray</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-6.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Ralph Edwards</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-7.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Jerome Bell</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="instr-card style2">
+                                <div class="instr-img global-img">
+                                    <img src="assets/img/mentor/3-8.png" alt="Stadum">
+                                </div>
+                                <div class="box-content">
+                                    <a href="teacher-details.html" class="card-icon"><i class="fa-light fa-angle-right"></i></a>
+                                    <div class="media-body">
+                                        <h3 class="box-title"><a href="teacher.html">Alisa Smith</a></h3>
+                                        <span class="instr-desig">Teacher of Development</span>
+                                    </div>
+                                    <div class="th-social style3">
+                                        <a target="_blank" href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+                                        <div class="line"></div>
+                                        <a target="_blank" href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <span class="instr-shape2 shape-mockup spin d-none d-xl-block" data-right="4%" data-bottom="6%"><img src="assets/img/shape/instr-3-1.png" alt="Stadum"></span>
+    </section>
+-->
+    <!--==============================
+Marquee Area  
+==============================-->
+    <div class="marquee-area space-bottom  overflow-hidden">
+        <div class="container-fluid p-0">
+            <div class="swiper th-slider marquee-slider1"
+                data-slider-options='{"breakpoints":{"0":{"slidesPerView":"auto"}},"autoplay":{"delay":0,"disableOnInteraction":false},"noSwiping":"true","speed":10000,"spaceBetween":40}'>
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/open-book.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">CREATION</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/scollarship.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">DISCOVER</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/open-book.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">INNOVATE</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/open-book.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">EDUCATION</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/scollarship.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">CASE STUDIES</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/open-book.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">CREATION</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/open-book.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">DISCOVER</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="marquee-card">
+                            <div class="color-masking">
+                                <img src="assets/img/icon/scollarship.svg" alt="icon">
+                            </div>
+                            <a target="_blank" href="#">INNOVATE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!--==============================
+	Footer Area
+==============================-->
+    <footer class="footer-wrapper footer-default footer-overlay" data-bg-src="assets/img/bg/footerbg1.png">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row gy-40 align-items-center justify-content-between">
+                    <div class="col-xl-auto">
+                        <div class="footer-logo z-index-common" data-cue="slideInLeft">
+                            <a href="home-university.html">
+                                <img src="assets/img/footerimage.png" style="max-width:40%;" alt="Birla">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xl-auto">
+                        <div class="client-group-wrap z-index-common" data-cue="slideInRight">
+                            <div class="widget footer-widget">
+
+                                <div class="th-social">
+                                    <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+                                    <a href="https://pinterest.com"><i class="fab fa-pinterest-p"></i></a>
+                                    <a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="https://linkedin.com"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <h4 class="title">Have any question?
+                                <a href="contact.html"><img src="assets/img/icon/chat2.svg" alt=""> <span
+                                        class="text-theme">Live</span></a> chat now
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="widget-area">
+                <div class="row justify-content-between">
+                    <div class="col-md-6 col-xl-auto">
+                        <div class="widget footer-widget">
+                            <div class="th-widget-about">
+                                <h3 class="widget_title">About Birla</h3>
+                                <p class="about-text">Birla Open Minds International School</b> began with a
+                                    mission
+                                    to create a space where
+                                    curiosity grows and potential thrives. Today, that vision continues to
+                                    inspire
+                                    students,
+                                    families, and the entire school community. </p>
+                                <div class="footer-info">
+                                    <a href="#">
+                                        <span class="footer-info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                        Near Toll Plaza,Bibinagar,
+                                        Yadadri District – Telangana,
+                                        Pin Code - 508126.
+                                    </a>
+                                    <a href="mailto:  info@birlaopenmindsschool.in">
+                                        <span class="footer-info-icon"><i class="fa-solid fa-envelope"></i></span>
+                                        info@birlaopenmindsschool.in
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-auto">
+                        <div class="widget widget_nav_menu footer-widget">
+                            <h3 class="widget_title">Useful Links</h3>
+                            <div class="menu-all-pages-container">
+                                <ul class="menu">
+
+                                    <li><a href="about.html">Admission</a></li>
+                                    <li><a href="teacher.html">Faculty & Stuffs</a></li>
+                                    <li><a href="Contact-to-management.html">Contact to Management</a></li>
+                                    <li><a href="about.html">About Us</a></li>
+                                    <li><a href="campus.html">Campus Life</a></li>
+                                    <li><a href="event.html">Recent Events</a></li>
+                                    <li><a href="faq.html">FAQ Page</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-auto">
+                        <div class="widget widget_nav_menu footer-widget">
+                            <h3 class="widget_title">Our Programs</h3>
+                            <div class="menu-all-pages-container">
+                                <ul class="menu">
+                                    <li><a href="about.html">Ungraduate Programs</a></li>
+                                    <li><a href="about.html">Graduate Programs</a></li>
+                                    <li><a href="about.html">Certificate Programs</a></li>
+                                    <li><a href="about.html">Accelerate Programs</a></li>
+                                    <li><a href="about.html">Online Programs</a></li>
+                                    <li><a href="about.html">Financial Planning</a></li>
+                                    <li><a href="about.html">Business Advisory</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-auto">
+                        <div class="widget th-widget-instagram footer-widget">
+                            <h3 class="widget_title">Instagram</h3>
+                            <div class="instagram-feeds">
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-1.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-1.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-2.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-2.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-3.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-3.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-4.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-4.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-5.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-5.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-6.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-6.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-7.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-7.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-8.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-8.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="insta-thumb">
+                                    <img src="assets/img/widget/insta-feed-1-9.jpg" alt="Image">
+                                    <a href="assets/img/widget/insta-feed-1-9.jpg" class="insta-btn popup-image"><i
+                                            class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-wrap z-index-common">
+            <div class="container">
+                <div class="row justify-content-center gy-3 align-items-center">
+                    <div class="col-lg-6">
+                        <p class="copyright-text">
+                            <i class="fal fa-copyright"></i> Copyright 2025 <a href="home-university.html">Birla Open
+                                Minds International School</a>.
+                            All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 text-lg-end text-center">
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="about.html">Privacy Policy</a></li>
+                                <li><a href="about.html">Terms of services</a></li>
+                                <li><a href="about.html">Disclaimer</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--********************************
+			Code End  Here 
+	******************************** -->
+
+    <!-- Scroll To Top -->
+    <div class="scroll-top">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+                style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
+            </path>
+        </svg>
+    </div>
+    <!--==============================
+modal Area  
+==============================-->
+    <div id="login-form" class="popup-login-register mfp-hide">
+        <ul class="nav" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-menu" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home"
+                    type="button" role="tab" aria-controls="pills-home" aria-selected="false">Login</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-menu active" id="pills-profile-tab" data-bs-toggle="pill"
+                    data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                    aria-selected="true">Register</button>
+            </li>
+        </ul>
+        <div class="tab-content" id="pills-tabContent">
+            <div class="tab-pane fade" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab">
+                <h3 class="box-title mb-30">Sign in to your account</h3>
+                <div class="th-login-form">
+                    <form action="mail.php" method="POST" class="login-form ajax-contact">
+                        <div class="row">
+                            <div class="form-group col-12">
+                                <label>Username or email</label>
+                                <input type="text" class="form-control" name="email" id="email" required="required">
+                            </div>
+                            <div class="form-group col-12">
+                                <label>Password</label>
+                                <input type="password" class="form-control" name="pasword" id="pasword"
+                                    required="required">
+                            </div>
+
+                            <div class="form-btn mb-20 col-12">
+                                <button class="th-btn btn-fw th-radius2 ">Send Message</button>
+                            </div>
+                        </div>
+                        <div id="forgot_url">
+                            <a href="my-account.html">Forgot password?</a>
+                        </div>
+                        <p class="form-messages mb-0 mt-3"></p>
+                    </form>
+                </div>
+            </div>
+            <div class="tab-pane fade active show" id="pills-profile" role="tabpanel"
+                aria-labelledby="pills-profile-tab">
+                <h3 class="th-form-title mb-30">Sign in to your account</h3>
+                <form action="mail.php" method="POST" class="login-form ajax-contact">
+                    <div class="row">
+                        <div class="form-group col-12">
+                            <label>Username*</label>
+                            <input type="text" class="form-control" name="usename" id="usename" required="required">
+                        </div>
+                        <div class="form-group col-12">
+                            <label>First name*</label>
+                            <input type="text" class="form-control" name="firstname" id="firstname" required="required">
+                        </div>
+                        <div class="form-group col-12">
+                            <label>Last name*</label>
+                            <input type="text" class="form-control" name="lastname" id="lastname" required="required">
+                        </div>
+                        <div class="form-group col-12">
+                            <label for="new_email">Your email*</label>
+                            <input type="text" class="form-control" name="new_email" id="new_email" required="required">
+                        </div>
+                        <div class="form-group col-12">
+                            <label for="new_email_confirm">Confirm email*</label>
+                            <input type="text" class="form-control" name="new_email_confirm" id="new_email_confirm"
+                                required="required">
+                        </div>
+                        <div class="statement">
+                            <span class="register-notes">A password will be emailed to you.</span>
+                        </div>
+
+                        <div class="form-btn mt-20 col-12">
+                            <button class="th-btn btn-fw th-radius2 ">Sign up</button>
+                        </div>
+                    </div>
+                    <p class="form-messages mb-0 mt-3"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="modal fade" id="institutionModal" tabindex="-1" aria-labelledby="institutionModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="institutionModalLabel">Institutions</h5>
+
+                    <button type="button" class="btn" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="fa fa-times"></i>
+                    </button>
+                </div>
+
+                <!-- <div class="modal-body" > -->
+
+                                    <div class="modal-body" style="background:#f2f2f2;">
+
+                                    <div class="table-responsive">
+                                        <table class="inst-table w-100">
+                                            <thead>
+                                                <tr>
+                                                    <!-- <th style="width:68%; ">Institutions</th> -->
+
+                                                    <th
+                                                        style="width:68%; background:#eaeaea; font-weight:700; padding:12px 15px;">
+                                                        Institutions
+                                                    </th>
+                                                    <th
+                                                        style="width:68%;  background:#eaeaea; font-weight:700; padding:12px 15px;">
+                                                        Mobile No.</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td><span class="bullet"></span>CBSE : Class IX to XII</td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>CBSE : Class Nursery to VIII</td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>RBSE : Class VI to XII (Residential)
+                                                    </td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>RBSE : Class IV to XII
+                                                        (Day-Scholars)</td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>IIT - JEE | NEET</td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr class="highlight-blue">
+                                                    <td><span class="bullet"></span>Olympiad | Pre Foundation</td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>M.Sc. | M.A. | B.Sc. | B.A. | B.Com.
+                                                    </td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr class="highlight-blue">
+                                                    <td><span class="bullet"></span>NDA | TES | SSB</td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>Air Force | Navy | Army | Police
+                                                    </td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="bullet"></span>B.Ed. | B.Sc. + B.Ed | B.A. + B.Ed.
+                                                    </td>
+                                                    <td>phone number</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+    <!--==============================
+    All Js File
+============================== -->
+    <!-- Jquery -->
+    <script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
+    <!-- Swiper Js -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Magnific Popup -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- Counter Up -->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <!-- Range Slider -->
+    <script src="assets/js/jquery-ui.min.js"></script>
+    <!-- Isotope Filter -->
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <!-- Wow Js -->
+    <script src="assets/js/wow.min.js"></script>
+
+    <!-- Gsap Animation -->
+    <script src="assets/js/gsap.min.js"></script>
+    <!-- ScrollTrigger -->
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <!-- SplitText -->
+    <script src="assets/js/SplitText.min.js"></script>
+    <!-- Lenis Js -->
+    <script src="assets/js/lenis.min.js"></script>
+    <!-- Main Js File -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
